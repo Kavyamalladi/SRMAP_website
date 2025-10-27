@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Login | SRM AP</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav>
+    <h2>SRM AP University</h2>
+    <div>
+      <a href="index.html">Home</a>
+      <a href="login.html">Login</a>
+    </div>
+  </nav>
+
+  <form onsubmit="return validateLogin()">
+    <h2>Student Login</h2>
+    <input type="text" id="username" placeholder="Enter Roll Number">
+    <input type="password" id="password" placeholder="Enter Password">
+    <button type="submit">Login</button>
+    <p id="error" style="color:red;text-align:center;margin-top:10px;"></p>
+  </form>
+
+  <footer>
+    <p>© 2025 SRM AP University</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
